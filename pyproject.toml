@@ -131,10 +131,10 @@ dev = [
 ]
 
 [project.urls]
-Homepage = "https://github.com/lazy-monster/dyon"
-Repository = "https://github.com/lazy-monster/dyon"
-Documentation = "https://github.com/lazy-monster/dyon/tree/main/guide"
-Issues = "https://github.com/lazy-monster/dyon/issues"
+Homepage = "https://github.com/metacogneuron/dyon"
+Repository = "https://github.com/metacogneuron/dyon"
+Documentation = "https://github.com/metacogneuron/dyon/tree/main/guide"
+Issues = "https://github.com/metacogneuron/dyon/issues"
 
 [project.scripts]
 dyon = "dyon.cli.main:cli"
